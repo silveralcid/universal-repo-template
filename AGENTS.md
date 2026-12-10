@@ -21,7 +21,7 @@ Apply proportionally to the task; these expectations do not authorize unrelated 
 3. **Self-improve:** Use observed failures, tests, and feedback for small, evidence-driven improvements. Defer speculative refactors and larger scope changes.
 4. **Scalable, modular, DRY:** Reuse existing components, give behaviors clear owners, and keep boundaries simple. Add abstractions or capacity only for demonstrated needs.
 5. **DO NOT OVERENGINEER:** Deliver the simplest maintainable, verified end-to-end solution. Avoid speculative layers, services, tooling, agents, and documentation.
-6. **Research first; reuse before reinventing:** Before significant new functionality, inspect the project and proven public solutions, including official docs, libraries, open-source repos, and APIs. Prefer **ADOPT > ADAPT > BUILD**. Assess licensing, security, maintenance, fit, and total integration cost; preserve required notices and provenance. Keep research proportional so it never replaces delivery. See [startup](docs/agents/startup.md).
+6. **Mandatory build-versus-adapt gate:** Challenge the premise of material new builds, even when explicitly requested. Actively research existing commercial, free/open-source and native solutions; prefer **ADOPT > CONFIGURE > ADAPT > BUILD**. Document why custom work is justified, including ownership cost, and reassess when scope or complexity materially expands. Routine fixes need only a proportional local reuse check. See [startup](docs/agents/startup.md) for the full decision gate; preserve applicable license notices and provenance.
 
 ## Authorization and scope
 
